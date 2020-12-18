@@ -1,12 +1,120 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    xmlns:tools="http://schemas.android.com/tools"
-    >
-    <androidx.recyclerview.widget.RecyclerView
-        tools:listitem="@layout/photo_item_card_view"
+<layout>
+
+    <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        />
-</LinearLayout>
+        tools:context=".areas.gallery.GalleryFragment">
+
+        <androidx.coordinatorlayout.widget.CoordinatorLayout
+            android:id="@+id/coordinatorLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <LinearLayout
+                android:layout_width="0px"
+                android:layout_height="0px"
+                android:focusable="true"
+                android:focusableInTouchMode="true" />
+
+            <com.google.android.material.appbar.AppBarLayout
+                android:id="@+id/fragment_gallery_app_bar_layout"
+                android:layout_width="match_parent"
+
+                android:layout_height="wrap_content"
+                android:background="?attr/gallerySearchBackGroundColor"
+                android:fitsSystemWindows="true"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@android:color/transparent"
+                    android:orientation="horizontal"
+                    android:paddingLeft="@dimen/standard_padding"
+                    android:paddingTop="@dimen/standard_padding"
+                    android:paddingRight="@dimen/standard_padding"
+                    android:paddingBottom="@dimen/standard_padding"
+                    app:layout_scrollFlags="scroll|enterAlways">
+
+                    <com.milimarty.flicker.gcomponent.customviews.CustomEditText
+                        android:id="@+id/fragment_gallery_search_edit_text"
+                        android:layout_width="0dp"
+                        android:layout_height="35dp"
+                        android:layout_marginStart="8dp"
+                        android:layout_marginLeft="@dimen/Xlarge_margin"
+                        android:layout_marginEnd="8dp"
+                        android:layout_weight="0.9"
+                        android:background="@drawable/selector_search_edit_text"
+                        android:drawableRight="@drawable/search_icon"
+                        android:elevation="@dimen/standard_padding"
+                        android:hint="@string/search"
+                        android:inputType="text"
+                        android:maxLength="20"
+                        android:maxLines="1"
+                        android:paddingLeft="@dimen/standard_margin"
+                        android:paddingTop="@dimen/standard_margin"
+                        android:paddingRight="10dp"
+                        android:paddingBottom="@dimen/standard_margin"
+                        android:textColorHint="?attr/tintColor"
+                        android:textSize="@dimen/text_input" />
+
+                    <LinearLayout
+
+
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="0.1"
+                        android:gravity="center">
+
+                        <ImageButton
+                            android:id="@+id/fragment_gallery_gird_image_btn"
+                            android:layout_width="25dp"
+                            android:layout_height="25dp"
+                            android:layout_gravity="center"
+                            android:background="@drawable/grid_view_icon"
+                            android:foreground="?attr/selectableItemBackground" />
+                    </LinearLayout>
+
+                </LinearLayout>
+
+
+            </com.google.android.material.appbar.AppBarLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/fragment_gallery_recycler_view"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:layoutAnimation="@anim/layout_animation_from_bottom"
+                app:layoutManagerOrientation="vertical"
+                app:layoutManagerReverse="false"
+                app:layoutManagerType="linear"
+                app:layout_behavior="@string/appbar_scrolling_view_behavior"
+                tools:listitem="@layout/photo_item_card_view" />
+        </androidx.coordinatorlayout.widget.CoordinatorLayout>
+
+
+        <com.milimarty.flicker.gcomponent.customviews.CustomButton
+            android:id="@+id/fragment_gallery_retry_button"
+            android:layout_width="150dp"
+            android:layout_height="@dimen/min_button_height"
+            android:layout_centerInParent="true"
+            android:text="@string/retry" />
+
+        <com.wang.avi.AVLoadingIndicatorView
+            android:id="@+id/fragment_gallery_recycler_view_loading"
+            style="@style/AVLoadingIndicatorView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerInParent="true"
+            android:translationZ="10dp"
+            app:indicatorColor="?attr/primaryColor"
+            app:indicatorName="BallPulseIndicator" />
+
+    </RelativeLayout>
+
+</layout>

@@ -12,6 +12,9 @@
     <color name="gray">#27293d</color>
     <color name="darkBlue">#2191f7</color>
     <!--  light theme color -->
-    <color name="vanilla">#eeeeee</color>
+    <color name="vanilla">#C8C8C8</color>
     <color name="lightBlue">#2181f7</color>
+
+
+
 </resources>

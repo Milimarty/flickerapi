@@ -1,60 +1,69 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent"
-    android:layout_height="250dp">
+<layout>
+    <data>
+        <variable
+            name="photoItem"
+            type="com.milimarty.flicker.areas.gallery.model.GalleryItemModels.Photo" />
+    </data>
 
-    <ImageView
-        android:id="@+id/photo_item_image_view"
+    <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        xmlns:tools="http://schemas.android.com/tools"
         android:layout_width="match_parent"
-        android:layout_height="match_parent" />
+        android:layout_height="250dp">
 
-    <View
-        android:layout_width="match_parent"
-        android:layout_height="60dp"
-        android:layout_alignBottom="@id/photo_item_image_view"
-        android:background="@drawable/photo_item_gradient_view" />
+        <ImageView
+            android:id="@+id/photo_item_image_view"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
 
-    <com.milimarty.flicker.gcomponent.customviews.CustomTextView
-        android:id="@+id/photo_item_title_text_view"
-        android:layout_width="wrap_content"
-        android:maxWidth="160dp"
-        android:layout_height="wrap_content"
-        android:layout_alignParentStart="true"
-        android:layout_alignParentBottom="true"
-        android:layout_margin="8dp"
-        android:ellipsize="end"
-        android:gravity="center"
-        android:maxLines="1"
-        android:textColor="@color/white"
-        android:textSize="@dimen/page_titles"
-        tools:text="title" />
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_alignBottom="@id/photo_item_image_view"
+            android:background="@drawable/shape_photo_item_gradient_view" />
 
-    <ImageView
-        android:id="@+id/photo_item_comment_icon_image_view"
-        android:layout_width="25dp"
-        android:layout_height="25dp"
-        android:layout_alignParentEnd="true"
-        android:layout_alignParentBottom="true"
-        android:layout_marginEnd="8dp"
-        android:layout_marginBottom="8dp"
-        android:src="@drawable/comment_icon" />
+        <com.milimarty.flicker.gcomponent.customviews.CustomTextView
+            android:text="@{photoItem.title}"
+            android:id="@+id/photo_item_title_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentStart="true"
+            android:layout_alignParentBottom="true"
+            android:layout_margin="8dp"
+            android:ellipsize="end"
+            android:gravity="center"
+            android:maxWidth="160dp"
+            android:maxLines="1"
+            android:textColor="@color/white"
+            android:textSize="@dimen/page_titles"
+            tools:text="title" />
 
-    <com.milimarty.flicker.gcomponent.customviews.CustomTextView
-        android:id="@+id/photo_item_comment_text_view"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_alignParentBottom="true"
-        android:layout_marginRight="4dp"
-        android:layout_marginBottom="8dp"
-        android:layout_toStartOf="@+id/photo_item_comment_icon_image_view"
-        android:ellipsize="end"
-        android:gravity="center"
-        android:maxLines="1"
-        android:textColor="@color/white"
-        android:textSize="@dimen/page_titles"
-        tools:text="20" />
+<!--        <ImageView-->
+<!--            android:id="@+id/photo_item_comment_icon_image_view"-->
+<!--            android:layout_width="25dp"-->
+<!--            android:layout_height="25dp"-->
+<!--            android:layout_alignParentEnd="true"-->
+<!--            android:layout_alignParentBottom="true"-->
+<!--            android:layout_marginEnd="8dp"-->
+<!--            android:layout_marginBottom="8dp"-->
+<!--            android:src="@drawable/comment_icon" />-->
+
+<!--        <com.milimarty.flicker.gcomponent.customviews.CustomTextView-->
+<!--            android:id="@+id/photo_item_comment_text_view"-->
+<!--            android:layout_width="wrap_content"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:layout_alignParentBottom="true"-->
+<!--            android:layout_marginRight="4dp"-->
+<!--            android:layout_marginBottom="8dp"-->
+<!--            android:layout_toStartOf="@+id/photo_item_comment_icon_image_view"-->
+<!--            android:ellipsize="end"-->
+<!--            android:gravity="center"-->
+<!--            android:maxLines="1"-->
+<!--            android:textColor="@color/white"-->
+<!--            android:textSize="@dimen/page_titles"-->
+<!--            tools:text="20" />-->
 
 
-</RelativeLayout>
+    </RelativeLayout>
+</layout>

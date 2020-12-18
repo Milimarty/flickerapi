@@ -1,5 +1,28 @@
 package com.milimarty.flicker.utils
 
+import android.content.Context
+
 object Constants {
-    var customFont:String = "fonts/IRANYekanMobileMedium.ttf"
+    /**
+     * Fonts
+     */
+    var customFont:String = "font/sf_font.otf"
+
+    /**
+     * Global Context
+     */
+    lateinit var _contextG: Context
+
+    /**
+     * BASE URL
+     */
+    const val BASE_URL:String = "https://api.flickr.com/services/rest/"
+
+    var PARE_PAGE:Int = 10
+
+    const val FIRST_PAGE_INDEX = 1
+
+    const val DEFAULT_SEARCH_TEXT = "flicker"
+
+
 }

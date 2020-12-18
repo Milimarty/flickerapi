@@ -40,6 +40,8 @@ android {
 
     buildFeatures {
         viewBinding true
+        dataBinding true
+
     }
 
 
@@ -79,6 +81,25 @@ dependencies {
      * Glide
      */
     implementation "com.github.bumptech.glide:glide:$glideVersion"
+
+    /*
+     * Retrofit
+     */
+    implementation "com.squareup.retrofit2:retrofit:$retrofitVersion"
+    /**
+     * GSON
+     */
+    implementation "com.squareup.retrofit2:converter-gson:$retrofitVersion"
+
+    /*
+    Loading
+     */
+    implementation "com.wang.avi:library:$wangAvi"
+
+    /**
+     * Animation
+     */
+    implementation "com.mlsdev.animatedrv:library:$mlsdev"
 
 
 }

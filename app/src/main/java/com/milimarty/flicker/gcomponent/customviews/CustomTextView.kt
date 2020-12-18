@@ -6,9 +6,7 @@ import android.util.AttributeSet
 import androidx.appcompat.widget.AppCompatTextView
 import com.milimarty.flicker.utils.Constants.customFont
 
-/**
- * Created by Mili on 3/12/15.
- */
+
 class CustomTextView : AppCompatTextView {
 
 

@@ -3,5 +3,14 @@
     <attr name="photoItemText" format="color"/>
     <attr name="iconColor" format="color"/>
     <attr name="tintColor" format="color"/>
+    <attr name="gallerySearchBackGroundColor" format="color"/>
+
+    <attr name="primaryColor" format="color"/>
+    <attr name="secondaryColor" format="color"/>
+    <attr name="tertiaryColor" format="color"/>
+
+    <attr name="searchIconColor" format="color"/>
+
+
 
 </resources>

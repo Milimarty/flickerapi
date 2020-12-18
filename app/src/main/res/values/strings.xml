@@ -1,6 +1,7 @@
 <resources>
-    <string name="app_name">Filcker</string>
-
+    <string name="app_name">Flicker</string>
+    <string name="search">search</string>
+    <string name="retry">retry</string>
 
 
 </resources>
