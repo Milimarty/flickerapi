@@ -2,6 +2,9 @@
     <string name="app_name">Flicker</string>
     <string name="search">search</string>
     <string name="retry">retry</string>
+    <string name="cannot_load_items">cannot load items</string>
+    <string name="something_is_wrong_ops">somting is wrong ops!</string>
+    <string name="there_is_no_item_to_show">there is no item to show</string>
 
 
 </resources>

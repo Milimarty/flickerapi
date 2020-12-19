@@ -101,6 +101,16 @@ dependencies {
      */
     implementation "com.mlsdev.animatedrv:library:$mlsdev"
 
+    /*
+    * okhttp interceptor
+     */
+    implementation "com.squareup.okhttp3:logging-interceptor:$loggingInterceptor"
+
+    /**
+     * Grid Library
+     */
+    implementation "com.arasthel:spannedgridlayoutmanager:$spannedgridlayoutmanager"
+
 
 }
 

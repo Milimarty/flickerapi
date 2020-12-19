@@ -103,7 +103,31 @@
             android:layout_width="150dp"
             android:layout_height="@dimen/min_button_height"
             android:layout_centerInParent="true"
-            android:text="@string/retry" />
+            android:text="@string/retry"
+            android:visibility="gone" />
+
+        <com.milimarty.flicker.gcomponent.customviews.CustomTextView
+            android:id="@+id/fragment_gallery_error_text_view"
+            android:layout_above="@+id/fragment_gallery_retry_button"
+            android:layout_width="150dp"
+            android:layout_height="@dimen/min_button_height"
+            android:layout_centerInParent="true"
+            android:gravity="center"
+            android:text="@string/something_is_wrong_ops"
+            android:textColor="?attr/textColor"
+            android:textSize="@dimen/paragraph_text"
+            android:visibility="gone" />
+
+        <com.milimarty.flicker.gcomponent.customviews.CustomTextView
+            android:id="@+id/fragment_gallery_empty_text_view"
+            android:textColor="?attr/textColor"
+            android:gravity="center"
+            android:textSize="@dimen/paragraph_text"
+            android:layout_width="150dp"
+            android:layout_height="@dimen/min_button_height"
+            android:layout_centerInParent="true"
+            android:text="@string/there_is_no_item_to_show"
+            android:visibility="gone" />
 
         <com.wang.avi.AVLoadingIndicatorView
             android:id="@+id/fragment_gallery_recycler_view_loading"
@@ -112,6 +136,7 @@
             android:layout_height="wrap_content"
             android:layout_centerInParent="true"
             android:translationZ="10dp"
+            android:visibility="gone"
             app:indicatorColor="?attr/primaryColor"
             app:indicatorName="BallPulseIndicator" />
 

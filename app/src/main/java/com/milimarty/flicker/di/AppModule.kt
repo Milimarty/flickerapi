@@ -1,5 +1,6 @@
 package com.milimarty.flicker.di
 
+import com.google.gson.GsonBuilder
 import com.milimarty.flicker.api.FlickerApi
 import com.milimarty.flicker.utils.Constants
 import dagger.Module
@@ -17,10 +18,15 @@ object AppModule {
 
     @Provides
     @Singleton
-    fun provideRetrofit(): Retrofit =
-        Retrofit.Builder().baseUrl(Constants.BASE_URL)
-            .addConverterFactory(GsonConverterFactory.create())
+    fun provideRetrofit(): Retrofit {
+        val gson = GsonBuilder()
+            .setLenient()
+            .create()
+       return  Retrofit.Builder().baseUrl(Constants.BASE_URL)
+            .addConverterFactory(GsonConverterFactory.create(gson))
             .build()
+        }
+       
 
     @Provides
     @Singleton

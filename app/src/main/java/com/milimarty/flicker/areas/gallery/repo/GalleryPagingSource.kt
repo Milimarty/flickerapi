@@ -1,5 +1,6 @@
 package com.milimarty.flicker.areas.gallery.repo
 
+import android.util.Log
 import androidx.paging.PagingSource
 import com.milimarty.flicker.api.FlickerApi
 import com.milimarty.flicker.areas.gallery.model.GalleryItemModels
@@ -22,16 +23,18 @@ class GalleryPagingSource(
                 page = position,
                 perPage = params.loadSize
             )
+            Log.d("RESPONSE-REQUEST", response.toString())
 
-            LoadResult.Page(
-                data = if (response.status == "ok") response.photo else listOf(),
+           return LoadResult.Page(
+                data = response.item.photo ,
                 prevKey = if (position == Constants.FIRST_PAGE_INDEX) null else position - 1,
-                nextKey = if (response.photo.isEmpty()) null else position + 1
+                nextKey = if (response.item.photo.isEmpty()) null else position + 1
 
             )
 
         } catch (e: Exception) {
-            LoadResult.Error(e)
+            e.printStackTrace()
+            return  LoadResult.Error(e)
         }
 
 

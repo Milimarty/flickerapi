@@ -6,8 +6,6 @@ import android.graphics.Color
 import android.graphics.Typeface
 import android.util.AttributeSet
 import androidx.appcompat.widget.AppCompatButton
-import androidx.appcompat.widget.AppCompatEditText
-import androidx.appcompat.widget.AppCompatTextView
 import androidx.core.content.ContextCompat
 import com.milimarty.flicker.R
 import com.milimarty.flicker.utils.Constants.customFont
@@ -47,7 +45,7 @@ class CustomButton : AppCompatButton {
         /**
          * set text Size
          */
-        textSize = Utils.dpToPx(R.dimen.buttons)
+        textSize = Utils.resourceDpToPx(R.dimen.buttons)
 
 
         if (!isInEditMode) {

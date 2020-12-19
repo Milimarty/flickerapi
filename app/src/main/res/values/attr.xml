@@ -10,6 +10,7 @@
     <attr name="tertiaryColor" format="color"/>
 
     <attr name="searchIconColor" format="color"/>
+    <attr name="textColor" format="color"/>
 
 
 

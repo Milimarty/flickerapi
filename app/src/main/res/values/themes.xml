@@ -22,6 +22,7 @@
         <item name="tintColor">@color/darkGray</item>
 
         <item name="searchIconColor">@color/lightBlue</item>
+        <item name="textColor">@color/darkGray</item>
 
 
 
@@ -48,7 +49,7 @@
 
 
         <item name="tintColor">@color/white</item>
-        
+        <item name="textColor">@color/vanilla</item>
         <item name="searchIconColor">@color/darkGray</item>
 
 
