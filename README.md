@@ -28,7 +28,7 @@
 * utils: contains utility classes used in the project
 * FlickerApp
 * MainActivity
-![alt text](1.png)
+![alt text](1.png "Title")
 
 ## Api Package 
 ### this package contains 
@@ -52,7 +52,7 @@
 >
 > > this is a generic class for getting the status and the data of the response
 > > 
-![alt text](2.png)
+![alt text](2.png "Title")
 
 # Areas Package 
 >gallery
@@ -80,7 +80,7 @@ the data taken from ui elements are sent to the ViewModel.
 this architecture solves lots of problems such as keeping the state of Recyclerview when configuration changes happen.
 this class is also responsible for getting the text from search bar and loading the data using the adapter.
 
-![alt text](3.png)
+![alt text](3.png "Title")
 
 
 
@@ -99,7 +99,7 @@ this class is also responsible for getting the text from search bar and loading 
 There is variable in this class named args that contains image model which is sent from GalleryFragment to this view using Navigation Component and than according to id of the 
 Required image data is loaded from repository into the viewmodel than into the UI  
 
-![alt text](4.png)
+![alt text](4.png "Title")
 
 # Di Package 
 
